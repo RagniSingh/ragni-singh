@@ -27,7 +27,7 @@
 
 - 🎓 Computer Science Graduate with AI Specialization.
 - 📊 Aspiring Business Analyst interested in Data Analytics.
-- 🔭 Currently working on Smart Business MIS & AI-Powered Performance Analytics Dashboard.
+- 🔭 Currently working on Smart_Business_MIS_Dashboard.xlsx
 - 🌱 Learning Excel, SQL, Power BI and Business Analytics.
 - 📈 Interested in Data Visualization, Reporting and Business Insights.
 - 💡 Passionate about problem-solving and continuous learning.
